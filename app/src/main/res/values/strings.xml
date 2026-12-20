@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MOTION CARE</string>
+    <string name="accessibility_description">MOTION CARE reads only screen structure labels (view IDs and tab names) of supported apps to detect short-video feeds such as YouTube Shorts and show a warning. It does not read messages, passwords or typed text, and it stores nothing outside your device.</string>
+</resources>
